@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "iphone-s3-control": {
+      "command": "C:/path/to/esp32-s3-iphone-control/.venv/Scripts/python.exe",
+      "args": [
+        "-B",
+        "C:/path/to/esp32-s3-iphone-control/PhoneControl/muse_mcp.py",
+        "--port",
+        "COM6"
+      ]
+    }
+  }
+}
